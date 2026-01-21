@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu1288
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn
+transformers>=4.48.0
+accelerate
+bitsandbytes
+pillow
+python-multipart
+wandb
+scipy
+termcolor
+huggingface_hub
+python-dotenv
